@@ -4,7 +4,17 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>Jihene Attia — Portfolio</title>
-<meta name="claude:search" content="Portfolio personnel d'une doctorante et enseignante en intelligence artificielle appliquée à la santé, au design sombre et cinématographique avec un réseau neuronal 3D lumineux en ouverture. Le visiteur parcourt la recherche et la publication IEEE, une simulation d'eye-tracking, l'expérience, la formation, une sphère 3D de compétences, des certifications holographiques, le bénévolat et le contact. Bilingue anglais et français avec un bouton EN/FR. Site CV, page personnelle, portfolio de chercheuse.">
+<meta name="claude:search" content="Portfolio personnel d'une doctorante et enseignante en intelligence artificielle appliquée à la santé, au design sombre et cinématographique avec un réseau neuronal 3D lumineux en ouverture. Le visiteur parcourt la recherche et la publication IEEE, une simulation d'eye-tracking, l'expérience, la formation, une sphère 3D de compétences, des certifications holographiques, le bénévolat et le contact. Bilingue anglais et français avec un bouton EN/FR, section projets et CV téléchargeable. Site CV, page personnelle, portfolio de chercheuse.">
+<meta name="description" content="Jihene Attia, PhD candidate in Artificial Intelligence at ISITCom (University of Sousse): AI for cognitive assessment in healthcare, eye-tracking and machine learning.">
+<meta property="og:type" content="website">
+<meta property="og:title" content="Jihene Attia | PhD Candidate in AI">
+<meta property="og:description" content="AI for cognitive assessment in healthcare · Eye-tracking & Machine Learning · IEEE author · Lecturer at ISITCom.">
+<meta property="og:url" content="https://jihene-ai.github.io/">
+<meta property="og:image" content="https://jihene-ai.github.io/og.png">
+<meta property="og:image:width" content="1200"><meta property="og:image:height" content="630">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="twitter:image" content="https://jihene-ai.github.io/og.png">
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3Ccircle cx='32' cy='32' r='32' fill='%23ff5a36'/%3E%3Ctext x='32' y='42' font-family='Arial' font-weight='700' font-size='26' text-anchor='middle' fill='white'%3EJA%3C/text%3E%3C/svg%3E">
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link href="https://fonts.googleapis.com/css2?family=Sora:wght@300;500;600;700;800&family=Inter:wght@400;500;600&display=swap" rel="stylesheet">
 <style>
@@ -60,7 +70,7 @@ nav .cta{background:var(--ink);color:#0b0c10;padding:10px 18px;border-radius:99p
 <div id="bar"></div><div id="cur"></div><div id="ring"></div>
 <nav>
 <a class="logo" href="#top"><i>JA</i>Jihene Attia</a>
-<ul><li><a href="#recherche" data-t="nr">Research</a></li><li><a href="#experience" data-t="ne">Experience</a></li><li><a href="#parcours" data-t="np">Education</a></li><li><a href="#competences" data-t="nc">Skills</a></li><li><a href="#certifications">Certifications</a></li></ul>
+<ul><li><a href="#recherche" data-t="nr">Research</a></li><li><a href="#experience" data-t="ne">Experience</a></li><li><a href="#projets" data-t="npj">Projects</a></li><li><a href="#parcours" data-t="np">Education</a></li><li><a href="#competences" data-t="nc">Skills</a></li><li><a href="#certifications">Certifications</a></li></ul>
 <div class="nr"><div class="lang" role="group" aria-label="Language"><button type="button" data-l="en" aria-pressed="true">EN</button><button type="button" data-l="fr" aria-pressed="false">FR</button></div><a class="cta" href="#contact">Contact</a></div>
 </nav>
 
@@ -101,7 +111,7 @@ nav .cta{background:var(--ink);color:#0b0c10;padding:10px 18px;border-radius:99p
 <div class="pill" data-t="pill"><b></b>PhD candidate in AI · University of Sousse</div>
 <h1 aria-label="Jihene Attia"><span class="ln" data-split>Jihene</span><span class="ln grad" data-split>Attia.</span></h1>
 <p class="role" data-t="role"><b>PhD candidate</b>, lecturer and future engineer.<br>I build AI for <span id="rot">cognitive assessment</span></p>
-<div class="btns"><a class="btn p mag" href="#recherche" data-t="b1">Explore my research →</a><a class="btn mag" href="#contact" data-t="b2">Get in touch</a></div>
+<div class="btns"><a class="btn p mag" href="#recherche" data-t="b1">Explore my research →</a><a class="btn mag" href="#contact" data-t="b2">Get in touch</a><a class="btn mag" href="CV_Jihene_Attia_2026.pdf" download data-t="cv1">Download CV ↓</a></div>
 <div class="stats"><div data-t="s1"><b data-n="1">0</b>IEEE paper published</div><div><b data-n="6">0</b>certifications</div><div data-t="s3"><b data-n="5">0</b>professional roles</div><div data-t="s4"><b>Top honors</b>Research Master’s</div></div>
 </div>
 <div class="hint" data-t="hint"><i></i>Scroll</div>
@@ -120,6 +130,11 @@ nav .cta{background:var(--ink);color:#0b0c10;padding:10px 18px;border-radius:99p
 .ab{display:grid;grid-template-columns:minmax(0,.8fr) minmax(0,1.6fr);gap:clamp(32px,6vw,90px)}
 .stmt{font:500 clamp(26px,3.6vw,46px)/1.22 Sora,sans-serif;letter-spacing:-.025em;margin:0 0 40px}
 .stmt .w{opacity:.14;transition:opacity .3s}.stmt .w.on{opacity:1}.stmt em{font-style:normal;color:var(--acc)}
+.ph{position:relative;margin-top:36px;max-width:320px;aspect-ratio:1;border-radius:28px;overflow:hidden;border:1px solid var(--line);box-shadow:0 40px 80px -40px rgba(255,90,54,.5)}
+.ph img{width:100%;height:100%;object-fit:cover;display:block;filter:saturate(1.05)}
+.ph::after{content:"";position:absolute;inset:0;background:linear-gradient(180deg,transparent 55%,rgba(7,8,12,.55));pointer-events:none}
+.ph span{position:absolute;left:16px;bottom:14px;z-index:1;font:600 13px Sora,sans-serif;color:#fff;display:flex;align-items:center;gap:8px}.ph span::before{content:"";width:8px;height:8px;border-radius:50%;background:var(--sup);box-shadow:0 0 10px var(--sup)}
+@media(max-width:900px){.ph{max-width:240px}}
 .ab p.sub{color:var(--mute);font-size:17px;max-width:42em;margin:0 0 40px}
 .facts{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:12px}
 .facts div{padding:20px 22px}.facts span{display:block;font-size:13px;color:var(--mute);margin-bottom:4px}.facts b{font-weight:600;font-size:15.5px}
@@ -127,7 +142,7 @@ nav .cta{background:var(--ink);color:#0b0c10;padding:10px 18px;border-radius:99p
 @media(max-width:520px){.facts{grid-template-columns:1fr}}
 </style>
 <section id="profil"><div class="wrap ab">
-<div><div class="lbl" data-t="npf">Profile</div><h2 class="rv" data-t="who">Who am I?</h2></div>
+<div><div class="lbl" data-t="npf">Profile</div><h2 class="rv" data-t="who">Who am I?</h2><div class="ph rv"><img src="jihene.jpg" alt="Portrait of Jihene Attia" width="480" height="480" loading="lazy"><span data-t="phc">Sousse, Tunisia</span></div></div>
 <div>
 <p class="stmt" id="stmt">I started in the Internet of Things, and today I do research in artificial intelligence for healthcare, so that every child can be assessed, even without speaking or moving.</p>
 <p class="sub rv" data-t="sub">A Research Master’s with top honors, an IEEE publication, and now a PhD at ISITCom, where I also teach. In parallel, I am completing my AI engineering degree at EPI. Outside the lab, I volunteer with the Civil Protection.</p>
@@ -197,6 +212,22 @@ nav .cta{background:var(--ink);color:#0b0c10;padding:10px 18px;border-radius:99p
 <section id="experience"><div class="wrap">
 <div class="lbl" data-t="ne">Experience</div><h2 class="rv" data-t="xh">From code to the field.</h2>
 <div class="xl" id="xp"></div>
+</div></section>
+
+<style>
+#projets{background:var(--bg2);border-block:1px solid var(--line)}
+.pjs{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,340px),1fr));gap:20px;margin-top:56px}
+.pj{padding:30px;display:flex;flex-direction:column;gap:12px;min-height:290px;transition:transform .35s,border-color .35s}
+.pj:hover{transform:translateY(-6px);border-color:rgba(255,90,54,.45)}
+.pj .ic{width:48px;height:48px;border-radius:14px;display:grid;place-items:center;font-size:22px;background:rgba(255,90,54,.12);border:1px solid rgba(255,90,54,.3)}
+.pj .ty{font:600 13px Sora,sans-serif;color:var(--acc)}
+.pj h3{font-size:22px;line-height:1.2}
+.pj p{margin:0;color:var(--mute);font-size:15.5px;flex:1}
+.pj a{font:600 14px Sora,sans-serif;color:var(--sup);text-decoration:none}
+</style>
+<section id="projets"><div class="wrap">
+<div class="lbl" data-t="npj">Projects</div><h2 class="rv" data-t="pjh">Selected work.</h2>
+<div class="pjs" id="pj"></div>
 </div></section>
 
 <style>
@@ -300,7 +331,7 @@ footer .wrap{display:flex;flex-wrap:wrap;justify-content:space-between;gap:12px}
 <h2 class="rv" data-t="cth">Let’s build something <span class="grad">intelligent.</span></h2>
 <p class="rv" data-t="ctp">Research collaboration, healthcare AI or a data project: write to me.</p>
 <div class="mail rv"><a href="mailto:jihenattia65@gmail.com">jihenattia65@gmail.com</a><button id="cp" type="button" data-t="cp">Copy</button></div>
-<div class="btns rv"><a class="btn p mag" href="https://www.linkedin.com/in/jihene-attia-92b341241" target="_blank" rel="noopener">LinkedIn ↗</a><a class="btn mag" href="https://github.com/jihene-AI" target="_blank" rel="noopener">GitHub ↗</a><a class="btn mag" href="https://ieeexplore.ieee.org/document/11603106" target="_blank" rel="noopener">IEEE Xplore ↗</a></div>
+<div class="btns rv"><a class="btn p mag" href="https://www.linkedin.com/in/jihene-attia" target="_blank" rel="noopener">LinkedIn ↗</a><a class="btn mag" href="https://github.com/jihene-AI" target="_blank" rel="noopener">GitHub ↗</a><a class="btn mag" href="https://ieeexplore.ieee.org/document/11603106" target="_blank" rel="noopener">IEEE Xplore ↗</a><a class="btn mag" href="CV_Jihene_Attia_2026.pdf" download data-t="cv2">Download CV ↓</a></div>
 <div class="tel" data-t="tel">+216 53 067 061 · Sousse, Tunisia</div>
 <div class="big" aria-hidden="true">Jihene Attia</div>
 </div></section>
@@ -315,10 +346,17 @@ const fine=matchMedia('(pointer:fine)').matches;
 const $=s=>document.querySelector(s),$$=s=>[...document.querySelectorAll(s)];
 
 /* ---------- Langues ---------- */
-const FR={"nr": "Recherche", "ne": "Expérience", "np": "Parcours", "nc": "Compétences", "npf": "Profil", "neg": "Engagement", "pill": "<b></b>Doctorante en IA · Université de Sousse", "role": "<b>Doctorante</b>, enseignante et ingénieure en devenir.<br>Je fais de l’IA pour <span id=\"rot\">l’évaluation cognitive</span>", "b1": "Découvrir mes recherches →", "b2": "Me contacter", "s1": "<b data-n=\"1\">0</b>article IEEE publié", "s3": "<b data-n=\"5\">0</b>expériences pro", "s4": "<b>Très Bien</b>mention en master", "hint": "<i></i>Défiler", "who": "Qui suis-je&nbsp;?", "sub": "Master de recherche obtenu avec la mention Très Bien, une publication IEEE, puis un doctorat à l’ISITCom, où j’enseigne aussi. En parallèle, je termine mon cycle d’ingénieur en IA à l’EPI. Et en dehors du labo, je suis volontaire à la Protection Civile.", "rh2": "L’IA qui lit<br><span class=\"grad\">le regard.</span>", "rhp": "Les tests cognitifs classiques demandent de parler ou d’utiliser ses mains. Mon travail cherche à les remplacer par le regard et l’IA.", "ptag": "Publication IEEE · 2026", "pp": "Une revue de 18 études récentes : eye-tracking, modes d’entrée alternatifs et IA. Elle propose un outil d’évaluation intelligent qui ne dépend ni de la parole ni du mouvement de l’enfant.", "dt1": "Auteurs", "dt2": "Conférence", "dd2": "IEEE 3SCEA 2026 · Le Caire, Égypte · 19–21 avril 2026", "rx": "Lire sur IEEE Xplore ↗", "gzs": "Simulation illustrative d’un parcours du regard", "k1": "Thèse de doctorat · depuis déc. 2026", "h1b": "L’IA pour l’évaluation cognitive en médecine", "p1b": "Détecter, évaluer et suivre les fonctions cognitives avec l’IA, pour aider les cliniciens à poser des diagnostics plus précoces et plus précis.", "k2": "Mémoire de master · mention Très Bien", "h2b": "Évaluation cognitive du niveau d’attention chez les enfants atteints de paralysie cérébrale", "p2b": "Eye-tracking et machine learning. Soutenu le 21 juillet 2026 à l’ISITCom.", "k3": "Encadrement", "p3b": "Un projet entre informatique et médecine physique et réadaptation (CHU Sahloul, Sousse).", "xh": "Du code au terrain.", "eh": "Formation.", "sh": "Ma boîte à outils.", "cap": "Fais glisser la sphère pour la faire pivoter", "ch": "Validé par <span class=\"grad\">les meilleurs.</span>", "engh": "Au-delà du code&nbsp;: <span class=\"grad\">volontaire</span> à la Protection Civile.", "l1": "<b>Bénévole et trésorière</b> de l’Association du Volontariat au service de la Protection Civile (AVSPC Sousse), depuis juin 2024.", "l2": "<b>Certificat d’encouragement</b> décerné par l’Office National de la Protection Civile pour les missions accomplies.", "l3": "Participation à l’<b>Opération Blanche</b> du Comité Régional de Gestion des Catastrophes de Sousse et à la Journée mondiale de la protection civile.", "l4": "<b>Formation de six mois</b> à la Direction Régionale de la Protection Civile de Sousse.", "l5": "Membre active du <b>Google Club</b> de l’ISITCom (2021–2023).", "cth": "Construisons quelque chose <span class=\"grad\">d’intelligent.</span>", "ctp": "Collaboration de recherche, IA en santé ou projet data : écris-moi.", "cp": "Copier", "tel": "+216 53 067 061 · Sousse, Tunisie", "ft": "Doctorante en IA · Sousse, Tunisie"};
+const FR={"npj":"Projets","pjh":"Projets choisis.","cv1":"Télécharger le CV ↓","cv2":"Télécharger le CV ↓","phc":"Sousse, Tunisie","nr": "Recherche", "ne": "Expérience", "np": "Parcours", "nc": "Compétences", "npf": "Profil", "neg": "Engagement", "pill": "<b></b>Doctorante en IA · Université de Sousse", "role": "<b>Doctorante</b>, enseignante et ingénieure en devenir.<br>Je fais de l’IA pour <span id=\"rot\">l’évaluation cognitive</span>", "b1": "Découvrir mes recherches →", "b2": "Me contacter", "s1": "<b data-n=\"1\">0</b>article IEEE publié", "s3": "<b data-n=\"5\">0</b>expériences pro", "s4": "<b>Très Bien</b>mention en master", "hint": "<i></i>Défiler", "who": "Qui suis-je&nbsp;?", "sub": "Master de recherche obtenu avec la mention Très Bien, une publication IEEE, puis un doctorat à l’ISITCom, où j’enseigne aussi. En parallèle, je termine mon cycle d’ingénieur en IA à l’EPI. Et en dehors du labo, je suis volontaire à la Protection Civile.", "rh2": "L’IA qui lit<br><span class=\"grad\">le regard.</span>", "rhp": "Les tests cognitifs classiques demandent de parler ou d’utiliser ses mains. Mon travail cherche à les remplacer par le regard et l’IA.", "ptag": "Publication IEEE · 2026", "pp": "Une revue de 18 études récentes : eye-tracking, modes d’entrée alternatifs et IA. Elle propose un outil d’évaluation intelligent qui ne dépend ni de la parole ni du mouvement de l’enfant.", "dt1": "Auteurs", "dt2": "Conférence", "dd2": "IEEE 3SCEA 2026 · Le Caire, Égypte · 19–21 avril 2026", "rx": "Lire sur IEEE Xplore ↗", "gzs": "Simulation illustrative d’un parcours du regard", "k1": "Thèse de doctorat · depuis déc. 2026", "h1b": "L’IA pour l’évaluation cognitive en médecine", "p1b": "Détecter, évaluer et suivre les fonctions cognitives avec l’IA, pour aider les cliniciens à poser des diagnostics plus précoces et plus précis.", "k2": "Mémoire de master · mention Très Bien", "h2b": "Évaluation cognitive du niveau d’attention chez les enfants atteints de paralysie cérébrale", "p2b": "Eye-tracking et machine learning. Soutenu le 21 juillet 2026 à l’ISITCom.", "k3": "Encadrement", "p3b": "Un projet entre informatique et médecine physique et réadaptation (CHU Sahloul, Sousse).", "xh": "Du code au terrain.", "eh": "Formation.", "sh": "Ma boîte à outils.", "cap": "Fais glisser la sphère pour la faire pivoter", "ch": "Validé par <span class=\"grad\">les meilleurs.</span>", "engh": "Au-delà du code&nbsp;: <span class=\"grad\">volontaire</span> à la Protection Civile.", "l1": "<b>Bénévole et trésorière</b> de l’Association du Volontariat au service de la Protection Civile (AVSPC Sousse), depuis juin 2024.", "l2": "<b>Certificat d’encouragement</b> décerné par l’Office National de la Protection Civile pour les missions accomplies.", "l3": "Participation à l’<b>Opération Blanche</b> du Comité Régional de Gestion des Catastrophes de Sousse et à la Journée mondiale de la protection civile.", "l4": "<b>Formation de six mois</b> à la Direction Régionale de la Protection Civile de Sousse.", "l5": "Membre active du <b>Google Club</b> de l’ISITCom (2021–2023).", "cth": "Construisons quelque chose <span class=\"grad\">d’intelligent.</span>", "ctp": "Collaboration de recherche, IA en santé ou projet data : écris-moi.", "cp": "Copier", "tel": "+216 53 067 061 · Sousse, Tunisie", "ft": "Doctorante en IA · Sousse, Tunisie"};
 const EN={};$$('[data-t]').forEach(el=>EN[el.dataset.t]=el.innerHTML);
 const D={
 en:{
+pj:[
+{i:'👁',ty:'Research · Master’s thesis',t:'Eye-tracking cognitive assessment',d:'Assessing attention in children with cerebral palsy using eye-tracking and machine learning, so that cognition can be measured without speech or movement. Led to an IEEE 3SCEA 2026 paper.',k:['Eye-tracking','Machine learning','Healthcare'],u:'https://ieeexplore.ieee.org/document/11603106',ul:'Read the paper ↗'},
+{i:'🩺',ty:'Final-year project · CREO',t:'DoctoLink',d:'Mobile application for medical practice management, integrating IoT devices to connect patients, doctors and the clinic.',k:['React Native','IoT','TypeScript']},
+{i:'🛡',ty:'NVIDIA DLI · Deep learning',t:'Network intrusion detection',d:'Detecting malicious traffic on the NSL-KDD dataset with GPU-accelerated XGBoost, an autoencoder trained on reconstruction error, and GANs.',k:['XGBoost','Autoencoders','GANs','GPU']},
+{i:'⚙',ty:'NVIDIA DLI · Time series',t:'Predictive maintenance',d:'Predicting hard-drive failures from real sensor data with XGBoost + RAPIDS, LSTM networks and autoencoders for anomaly detection.',k:['LSTM','RAPIDS','Anomaly detection']},
+{i:'💬',ty:'PFA · EPI',t:'EPI intelligent chatbot',d:'An intelligent chatbot designed to answer questions from students and visitors of EPI Digital School.',k:['NLP','Chatbot','AI']},
+{i:'🍽',ty:'Internship · COMofDUTY',t:'Twin Tower restaurant website',d:'Website for the Twin Tower restaurant, from the graphic design to the development.',k:['Web development','UI design']}],
 facts:[['Based in','Sousse, Tunisia'],['Status','PhD candidate · Lecturer'],['Lab','ISITCom — Univ. of Sousse'],['Engineering school','EPI Digital School'],['Languages','Arabic · French · English · German'],['Volunteering','Civil Protection since 2024']],
 edu:[
 {s:'ISITCom — University of Sousse',d:'PhD in Artificial Intelligence',w:'2026 —',now:1,k:['Healthcare AI','Cognitive assessment','Research']},
@@ -336,7 +374,7 @@ certs:[
 {c:'n',i:'▲',o:'NVIDIA Deep Learning Institute',t:'Applications of AI for Predictive Maintenance',p:'XGBoost + RAPIDS, LSTM networks and autoencoders to predict failures from sensor data.',d:'December 8, 2026'},
 {c:'n',i:'▲',o:'NVIDIA Deep Learning Institute',t:'Applications of AI for Anomaly Detection',p:'Network intrusion detection (NSL-KDD) with GPU-accelerated XGBoost, autoencoders and GANs.',d:'November 23, 2026'},
 {c:'m',i:'◆',o:'Microsoft',t:'Azure Fundamentals (AZ-900)',p:'Microsoft Certified: cloud concepts, Azure services, security and governance.',d:'June 2026'},
-{c:'h',i:'●',o:'HP LIFE · HP Foundation',t:'AI for Professionals',p:'Ethical use of AI, effective prompting and AI tools at work.',d:'2026'},
+{c:'h',i:'●',o:'HP LIFE · HP Foundation',t:'AI for Professionals',p:'Ethical use of AI, effective prompting and AI tools at work.',d:'January 19, 2026'},
 {c:'h',i:'●',o:'HP LIFE · HP Foundation',t:'Critical Thinking in the Age of AI',p:'Critical thinking, networking, personal branding and digital tools.',d:'January 20, 2026'},
 {c:'n',i:'▲',o:'NVIDIA DLI · Novation City',t:'Fundamentals of Deep Learning',p:'GPU acceleration and deep learning fundamentals, at the NVIDIA training held at Novation City, Sousse.',d:'2024'}],
 groups:[
@@ -353,6 +391,13 @@ sw:['Artificial intelligence','Machine learning','Deep learning','Python','Eye-t
 hot:['Artificial intelligence','Machine learning','Eye-tracking','Python','Cognitive assessment','Deep learning'],
 now:'Ongoing',load:'Loading',copied:'Copied ✓',sel:'Select the address',copy:'Copy'},
 fr:{
+pj:[
+{i:'👁',ty:'Recherche · Mémoire de master',t:'Évaluation cognitive par eye-tracking',d:'Évaluer l’attention chez les enfants atteints de paralysie cérébrale grâce à l’eye-tracking et au machine learning, sans dépendre de la parole ni du mouvement. A donné lieu à un article IEEE 3SCEA 2026.',k:['Eye-tracking','Machine learning','Santé'],u:'https://ieeexplore.ieee.org/document/11603106',ul:'Lire l’article ↗'},
+{i:'🩺',ty:'Projet de fin d’études · CREO',t:'DoctoLink',d:'Application mobile de gestion de cabinet médical intégrant des objets connectés pour relier patients, médecins et cabinet.',k:['React Native','IoT','TypeScript']},
+{i:'🛡',ty:'NVIDIA DLI · Deep learning',t:'Détection d’intrusions réseau',d:'Détection de trafic malveillant sur le jeu de données NSL-KDD avec XGBoost sur GPU, un autoencodeur basé sur l’erreur de reconstruction et des GANs.',k:['XGBoost','Autoencodeurs','GANs','GPU']},
+{i:'⚙',ty:'NVIDIA DLI · Séries temporelles',t:'Maintenance prédictive',d:'Prédiction des pannes de disques durs à partir de données de capteurs réelles avec XGBoost + RAPIDS, des réseaux LSTM et des autoencodeurs.',k:['LSTM','RAPIDS','Détection d’anomalies']},
+{i:'💬',ty:'PFA · EPI',t:'Chatbot intelligent de l’EPI',d:'Un chatbot intelligent conçu pour répondre aux questions des étudiants et des visiteurs de l’EPI Digital School.',k:['NLP','Chatbot','IA']},
+{i:'🍽',ty:'Stage · COMofDUTY',t:'Site du restaurant Twin Tower',d:'Site web du restaurant Twin Tower, du design graphique au développement.',k:['Développement web','Design UI']}],
 facts:[['Basée à','Sousse, Tunisie'],['Statut','Doctorante · Enseignante'],['Laboratoire','ISITCom — Univ. de Sousse'],['École d’ingénieur','EPI Digital School'],['Langues','Arabe · Français · Anglais · Allemand'],['Engagement','Protection Civile depuis 2024']],
 edu:[
 {s:'ISITCom — Université de Sousse',d:'Doctorat en Intelligence Artificielle',w:'2026 —',now:1,k:['IA en santé','Évaluation cognitive','Recherche']},
@@ -370,7 +415,7 @@ certs:[
 {c:'n',i:'▲',o:'NVIDIA Deep Learning Institute',t:'Applications of AI for Predictive Maintenance',p:'XGBoost + RAPIDS, réseaux LSTM et autoencodeurs pour prédire les pannes à partir de données de capteurs.',d:'8 décembre 2026'},
 {c:'n',i:'▲',o:'NVIDIA Deep Learning Institute',t:'Applications of AI for Anomaly Detection',p:'Détection d’intrusions réseau (NSL-KDD) avec XGBoost sur GPU, autoencodeurs et GANs.',d:'23 novembre 2026'},
 {c:'m',i:'◆',o:'Microsoft',t:'Azure Fundamentals (AZ-900)',p:'Microsoft Certified : bases du cloud, services Azure, sécurité et gouvernance.',d:'Juin 2026'},
-{c:'h',i:'●',o:'HP LIFE · HP Foundation',t:'L’IA pour les professionnels',p:'Usage éthique de l’IA, rédaction de prompts efficaces et outils IA au travail.',d:'2026'},
+{c:'h',i:'●',o:'HP LIFE · HP Foundation',t:'L’IA pour les professionnels',p:'Usage éthique de l’IA, rédaction de prompts efficaces et outils IA au travail.',d:'19 janvier 2026'},
 {c:'h',i:'●',o:'HP LIFE · HP Foundation',t:'La pensée critique à l’ère de l’IA',p:'Esprit critique, réseautage, marque personnelle et outils numériques.',d:'20 janvier 2026'},
 {c:'n',i:'▲',o:'NVIDIA DLI · Novation City',t:'Fundamentals of Deep Learning',p:'Accélération GPU et bases du deep learning, lors de la formation NVIDIA de Novation City à Sousse.',d:'2024'}],
 groups:[
@@ -408,6 +453,7 @@ $('#facts').innerHTML=L.facts.map((f,i)=>`<div class="glass rv spot" style="--d:
 $('#mq').innerHTML=[...L.mq,...L.mq].map(x=>`<span>${esc(x)}</span>`).join('');
 $$('#tl .step').forEach(e=>e.remove());
 $('#tl').insertAdjacentHTML('beforeend',L.edu.map(e=>`<div class="step rv"><div class="glass spot tilt"><div><h3>${esc(e.d)}${e.now?`<span class="now">${esc(L.now)}</span>`:''}</h3><p class="deg">${esc(e.s)}</p></div><span class="when">${esc(e.w)}</span>${chips(e.k)}</div></div>`).join(''));
+$('#pj').innerHTML=L.pj.map((e,i)=>`<article class="pj glass rv spot" style="--d:${i%3}"><div class="ic" aria-hidden="true">${e.i}</div><span class="ty">${esc(e.ty)}</span><h3>${esc(e.t)}</h3><p>${esc(e.d)}</p>${chips(e.k)}${e.u?`<a href="${esc(e.u)}" target="_blank" rel="noopener">${esc(e.ul)}</a>`:''}</article>`).join('');
 $('#xp').innerHTML=L.xp.map(e=>`<div class="xr rv"><span class="w">${esc(e.w)}</span><div><h3>${esc(e.t)}</h3><div class="o">${esc(e.o)}</div></div><div><p>${esc(e.d)}</p>${chips(e.k)}</div><span class="ar">→</span></div>`).join('');
 $('#certs').innerHTML=L.certs.map((c,i)=>`<div class="cert ${c.c} rv" style="--d:${i%3}" tabindex="0"><div class="iss"><i>${c.i}</i>${esc(c.o)}</div><div><h3>${esc(c.t)}</h3><p>${esc(c.p)}</p></div><span class="d">${esc(c.d)}</span></div>`).join('');
 $('#groups').innerHTML=L.groups.map((g,i)=>`<div class="grp rv" style="--d:${i}"><h3>${esc(g.t)}</h3><div>${g.l.map(x=>`<span class="sp">${esc(x)}</span>`).join('')}</div></div>`).join('');
